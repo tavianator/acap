@@ -6,7 +6,9 @@ use acap::kd::{FlatKdTree, KdTree};
 use acap::knn::NearestNeighbors;
 use acap::vp::{FlatVpTree, VpTree};
 
-use criterion::{black_box, criterion_group, criterion_main, BatchSize, Criterion};
+use criterion::{criterion_group, criterion_main, BatchSize, Criterion};
+
+use std::hint::black_box;
 
 type Point = Euclidean<[f32; 3]>;
 
